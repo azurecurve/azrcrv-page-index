@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Page Index
  * Description:		Displays Index of Pages using page-index Shortcode; uses the Parent Page field to determine content of index or one of supplied pageid or slug parameters.
- * Version:			2.0.0
+ * Version:			2.0.1
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve
